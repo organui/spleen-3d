@@ -81,8 +81,8 @@
   },
   "runtime": {
     "file": "spleen.glb",
-    "bytes": 1695732,
-    "sha256": "95d5d2478c0e466301c6a417e9360d1172e9444f552c87df1cd15a1122ecc7a1"
+    "bytes": 311220,
+    "sha256": "9a9c53bb8298f5c49bc5f5847067410fadfd1767c124f3ec14b0a7f737804920"
   },
   "structures": [
     {
